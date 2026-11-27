@@ -851,7 +851,8 @@ html[data-theme="light"] .hero-role {
 }
 
 .grid-2 {
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 22px;
 }
 
 .grid-3 {
