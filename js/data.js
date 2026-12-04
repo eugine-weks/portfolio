@@ -181,18 +181,18 @@ export const projects = [
     category: "Completed",
     description: "This is my personal portfolio website to showcase technical skills , software development journey and featured projects.",
     tech: ["HTML5", "Vanilla.js", "CSS3", "Morden UI/UX"],
-    github: "https://github.com/eugine-weks/eugineweks",
-    demo: "https://eugineweks.netlify.app/",
+    github: "https://github.com/eugine-weks/portfolio",
+    demo: "https://eugineweks.vercel.app/",
   },
   {
-    title: "WhatsApp Event-Booking App",
+    title: "ChatTicket Events",
     image: "images/project-3.jpg",
-    category: "Futured",
+    category: "In Progress",
     description:
       "A WhatsApp first event booking platform with payment intergration and ticket processing.",
     tech: ["React", "Python", "WhatsApp API", "PostgreSQL"],
-    github: "https://github.com/eugine-weks",
-    demo: "https://eventshub.com/",
+    github: "https://github.com/eugine-weks/chatticket-events",
+    demo: "https://chatticket.com/",
   },
   {
     title: "HustleKona",
@@ -201,7 +201,7 @@ export const projects = [
     description:
       "A blue color job finder oriented platform that connects local recruiters with blue color workers in their sorrounding.",
     tech: ["Typescript", "WebSockets", "Express.js","Open AI"],
-    github: "https://github.com/",
-    demo: "https://example.com/",
+    github: "https://github.com/eugine-weks",
+    demo: "https://eugine-weks.com/",
   }
 ];
